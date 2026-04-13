@@ -1,5 +1,8 @@
+![Conais-AI Team](https://conais.com/wp-content/uploads/2025/10/Conais-new-Logo.png)
+
 # 🤖 Conais-AI Team
 
+**Transforming businesses through the power of Artificial Intelligence...**
 **Transforming businesses through the power of Artificial Intelligence and Cloud Innovation.**
 
 At Conais, we bridge the gap between cutting-edge AI technology and real-world business challenges. 
